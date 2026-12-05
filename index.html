@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Navigate perimenopause | NABTA Health (concept by Dhruv Paleja)</title>
+<meta name="description" content="Unsolicited concept: NABTA's perimenopause page, rebuilt so ChatGPT, Perplexity and WhatsApp previews can read it.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Dubai;src:url(Dubai-Regular.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Dubai;src:url(Dubai-Bold.woff2) format("woff2");font-weight:700}
+:root{--b:#3596cd;--b2:#1f6f9e;--ink:#14324a;--mute:#5b7183;--sky:#eef6fb;--line:#d9e8f2;--bad:#c2410c;--badbg:#fff4ed}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.55 Dubai,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--b2)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+nav img{height:34px}
+.by{font-size:14px;color:var(--mute)}
+.hero{background:linear-gradient(180deg,var(--sky),#fff);padding:44px 0 50px;border-top:1px solid var(--line)}
+.pill{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:14px;color:var(--b2);font-weight:700}
+h1{font-weight:700;font-size:clamp(34px,5.2vw,62px);line-height:1.04;letter-spacing:-.02em;margin:16px 0 12px;max-width:980px}
+h1 span{color:var(--b)}
+.lede{font-size:21px;color:var(--mute);max-width:760px;margin:0}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px}
+.pane{border-radius:26px;border:1px solid var(--line);background:#fff;overflow:hidden;box-shadow:0 18px 50px rgba(20,50,74,.07);display:flex;flex-direction:column}
+.ph{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.ph b{color:var(--ink)}
+.before .ph{background:var(--badbg);color:var(--bad)}
+.after .ph{background:var(--sky);color:var(--b2)}
+.screen{padding:22px;flex:1}
+.bot{font:15px/1.6 Consolas,ui-monospace,monospace;color:#7a8794;background:#fafbfc;border:1px dashed #cfd8df;border-radius:14px;padding:18px;min-height:250px}
+.bot .t{color:var(--ink);font-weight:700}
+.big{display:flex;align-items:baseline;gap:12px;margin-top:16px}
+.big b{font-size:64px;line-height:1;color:var(--bad)}
+.after .big b{color:var(--b)}
+.big span{color:var(--mute);font-size:16px}
+.mini{border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-height:250px;font-size:15px}
+.mini .k{font-size:12px;color:var(--b2);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.mini h3{margin:2px 0 6px;font-size:24px}
+.mini ul{margin:6px 0 0;padding-left:18px;color:var(--mute)}
+.mini p{margin:4px 0;color:var(--mute)}
+.wins{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.win{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}
+.win b{display:block;font-size:30px;color:var(--b);line-height:1.1}
+.win span{font-size:15px;color:var(--mute)}
+.sec{padding:60px 0 0}
+.sec h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;margin:0 0 8px;letter-spacing:-.015em}
+.sec .sub{color:var(--mute);margin:0 0 24px;max-width:760px}
+.demo{border:1px solid var(--line);border-radius:30px;overflow:hidden}
+.dbar{background:var(--ink);color:#cfe3f1;font:13px Consolas,monospace;padding:10px 16px;display:flex;justify-content:space-between}
+.page{padding:40px}
+.page .g{color:var(--b2);font-weight:700;font-size:15px}
+.page h1{font-size:clamp(32px,4vw,50px);margin:6px 0 10px}
+.cols{display:grid;grid-template-columns:1.3fr .7fr;gap:34px;align-items:start}
+.hero2{border-radius:22px;width:100%;aspect-ratio:4/5;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chips span{background:var(--sky);border-radius:999px;padding:6px 12px;font-size:15px}
+.four{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}
+.four div{border:1px solid var(--line);border-radius:16px;padding:14px}
+.four small{color:var(--b2);font-weight:700}
+.four h4{margin:2px 0 4px;font-size:18px}.four p{margin:0;font-size:15px;color:var(--mute)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.steps div{background:var(--sky);border-radius:16px;padding:16px}
+.steps div:before{counter-increment:s;content:"0" counter(s);font-weight:700;color:var(--b)}
+.steps h4{margin:2px 0 4px}.steps p{margin:0;font-size:15px;color:var(--mute)}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--mute);margin:8px 0 0}
+.cta{display:inline-block;background:var(--b);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px;margin-top:10px}
+.changes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ch{background:var(--sky);border-radius:20px;padding:20px}
+.ch h3{margin:0 0 6px;font-size:20px}.ch p{margin:0;color:var(--mute);font-size:16px}
+.offer{margin-top:60px;background:var(--ink);color:#fff;border-radius:30px;padding:36px;display:grid;grid-template-columns:1.3fr 1fr;gap:26px}
+.offer h2{margin:0 0 8px;font-size:32px}.offer p{color:#cfe3f1;margin:0}
+.offer li{color:#e7f2fa;padding:6px 0}
+.also{font-size:14px;color:var(--mute);margin-top:30px}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0;text-align:center;color:var(--mute);font-size:14px}
+@media(max-width:900px){.ba,.cols,.offer{grid-template-columns:1fr}.wins,.changes,.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wins,.changes,.steps,.four{grid-template-columns:1fr}.page{padding:22px}}
+</style></head><body>
+<div class="wrap"><nav><img src="logo-en-BOAuVEnx.png" alt="NABTA Health"><span class="by">concept by Dhruv Paleja</span></nav></div>
+
+<div class="hero"><div class="wrap">
+<span class="pill">Checked 5 December 2026</span>
+<h1>A woman asks ChatGPT about perimenopause care in the UAE. <span>It reads 8 words of your page.</span></h1>
+<p class="lede">Every NABTA page (perimenopause, fertility, pricing, about) reaches AI assistants and WhatsApp link previews as the same one-line shell. I rebuilt the perimenopause page so they get all of it.</p>
+
+<div class="ba">
+<div class="pane before">
+<div class="ph"><span>Before</span><b>what ChatGPT receives</b></div>
+<div class="screen">
+<div class="bot">GET nabtahealth.com/goals/perimenopause<br><br><span class="t">Nabta Health – Personalised Preventive Care for Women</span><br><br>(empty page: the rest is drawn by JavaScript, which AI crawlers and link previews don't run)<br><br>Same text on /pricing, /about, /goals/fertility…</div>
+<div class="big"><b>8</b><span>readable words, on every page</span></div>
+</div>
+</div>
+<div class="pane after">
+<div class="ph"><span>After</span><b>same page, rebuilt</b></div>
+<div class="screen">
+<div class="mini">
+<div class="k">Goal · Menopause &amp; later life</div>
+<h3>Navigate perimenopause</h3>
+<p>Perimenopause can begin a decade before menopause…</p>
+<ul><li>Cycle changes, sleep disruption, brain fog</li><li>Oestrogen and progesterone shifts</li><li>Detection → Navigation → Prevention</li><li>Hormonal panel, HRT decision support, sleep plan</li><li>5 questions women actually ask, answered</li></ul>
+</div>
+<div class="big"><b>600+</b><span>readable words, with its own title and preview</span></div>
+</div>
+</div>
+</div>
+
+<div class="wins">
+<div class="win"><b>43</b><span>English pages in your sitemap, all sending the same shell</span></div>
+<div class="win"><b>×3</b><span>with Arabic and French: about 129 pages</span></div>
+<div class="win"><b>1</b><span>title shared by every page in a shared link</span></div>
+<div class="win"><b>0</b><span>redesign needed: same React app, same look</span></div>
+</div>
+</div></div>
+
+<div class="wrap">
+<section class="sec">
+<h2>The rebuilt page, live below</h2>
+<p class="sub">Same NABTA look, same words from your site. The difference: it arrives as finished HTML, so an assistant can read it, quote it and link to it.</p>
+<div class="demo">
+<div class="dbar"><span>nabtahealth.com/goals/perimenopause</span><span>readable without JavaScript ✓</span></div>
+<div class="page">
+<div class="cols">
+<div>
+<div class="g">Goal · Menopause &amp; Later Life</div>
+<h1>Navigate perimenopause</h1>
+<p>Perimenopause can begin a decade before menopause. Knowing what's happening, and getting real support, changes everything.</p>
+<div class="chips"><span>Cycle changes</span><span>Night sweats</span><span>Brain fog, anxiety</span><span>Fatigue</span><span>Weight around the middle</span><span>Joint pain</span></div>
+<h3>What's usually behind it</h3>
+<div class="four">
+<div><small>Hormonal</small><h4>Oestrogen and progesterone shifts</h4><p>Erratic hormone changes drive the most dramatic symptoms.</p></div>
+<div><small>Metabolic</small><h4>Insulin sensitivity changes</h4><p>Weight management gets harder. Plans need to evolve.</p></div>
+<div><small>Bone &amp; heart</small><h4>Long-term risk shifts</h4><p>Bone density and cardiovascular risk both change.</p></div>
+<div><small>Mental</small><h4>Mood and anxiety</h4><p>More reactive, and more responsive to support.</p></div>
+</div>
+</div>
+<img class="hero2" src="hero-woman-CCewkpqs.jpg" alt="A woman by a sunlit window">
+</div>
+<h3>A women-first plan for perimenopause</h3>
+<div class="steps">
+<div><h4>Detection</h4><p>Symptom tracking, hormonal screening and a bone, metabolic and cardiovascular baseline.</p></div>
+<div><h4>Navigation</h4><p>Your care team builds a plan: lifestyle, HRT decisions, mental health support.</p></div>
+<div><h4>Prevention</h4><p>Track the one signal that matters and watch insights build at 3, 7 and 14 days.</p></div>
+</div>
+<h3>Questions women ask</h3>
+<details open><summary>When does perimenopause start?</summary><p>It can begin up to a decade before menopause. Cycle changes, sleep disruption and mood shifts are among the signs NABTA lists.</p></details>
+<details><summary>Is it more than hot flushes?</summary><p>Yes. It can affect sleep, mood, memory, weight, joints and libido, and it changes long-term bone and heart risk.</p></details>
+<details><summary>Should I consider HRT?</summary><p>HRT is a decision worth making with proper information. NABTA's care team helps you weigh it for your history.</p></details>
+<details><summary>What's included with NABTA?</summary><p>Tracking and insights in every tier. Lab panels and clinical consultations are included from BetterCare.</p></details>
+<details><summary>Is NABTA a licensed provider?</summary><p>Clinical services are delivered through NABTA Health Clinics, regulated and licensed in the UAE.</p></details>
+<a class="cta" href="https://nabtahealth.com/goals/perimenopause">See the live page</a>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<h2>What changes for NABTA</h2>
+<div class="changes">
+<div class="ch"><h3>AI answers can cite you</h3><p>ChatGPT, Perplexity and Gemini can read and quote each goal page when women ask about PCOS, fertility or perimenopause in the UAE.</p></div>
+<div class="ch"><h3>Shared links look right</h3><p>A perimenopause link sent on WhatsApp shows "Navigate perimenopause", not the homepage line.</p></div>
+<div class="ch"><h3>Answers in women's words</h3><p>Each page gets the 5 questions women actually ask, in English, Arabic and French, which is the format assistants quote.</p></div>
+</div>
+</section>
+
+<div class="offer">
+<div><h2>I can do all 129 pages</h2><p>Pre-render every goal, pricing and clinic page in English, Arabic and French, add the question blocks, then track where NABTA shows up in ChatGPT and Perplexity answers each month. Your React app and design stay exactly as they are.</p></div>
+<ul><li>Week 1: all goal pages readable, with their own titles</li><li>Week 2: Arabic and French, question blocks</li><li>Monthly: AI-answer tracking report</li></ul>
+</div>
+
+<p class="also">Also noticed: the sitemap and llms.txt are already in good shape, so this is the one missing piece. Pre-rendering is a build step (for example vite-react-ssg); no visual change.</p>
+<p style="color:var(--mute)"><b style="color:var(--ink)">Dhruv Paleja</b> · 2 years SEO and AEO, 5 years building React/Next.js and Node products (Soul Yatri's backend: NestJS, 157 Prisma models). Remote, can start now. <a href="https://dhruvpaleja.vercel.app">dhruvpaleja.vercel.app</a></p>
+<footer>Unsolicited redesign concept by Dhruv Paleja, not affiliated with NABTA Health. Page text and images are from nabtahealth.com; the FAQ answers are drafted from NABTA's own copy for illustration. Checked 5 December 2026.</footer>
+</div>
+</body></html>
